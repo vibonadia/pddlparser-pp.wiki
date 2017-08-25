@@ -2,7 +2,7 @@
 1. [Predicates](#predicates)
 2. [Initial State](#initial-state)
 3. [Goal](#goal)
-4. Actions
+4. [Actions](#actions)
     1. Action
         1. Preconditions
         2. Effects
@@ -66,5 +66,46 @@ begin_goal
 1
 1 5
 end_goal
+```
+***
+## Actions
+> **begin_actions**
+>
+>> quantidade de ações
+>>
+>> **begin_action**
+>>> nome da ação
+>>>
+>>> **preconditions**
+>>>
+>>> quantidade de proposições
+>>>
+>>> n predicados descritos da seguinte forma: 0 ou 1 (predicado falso ou verdadeiro) e número do predicado
+>>>
+>>> **effects**
+>>>
+>>> quantidade de proposições
+>>>
+>>> n predicados descritos da seguinte forma: 0 ou 1 (predicado falso ou verdadeiro) e número do predicado 
+>>
+>> **end_action**
+>
+> **end_actions**
+
+Example:
+```
+begin_actions
+1
+begin_action
+move_rooma_roomb
+preconditions
+1
+1 10
+effects
+2
+1 11
+0 10
+end_action
+end_actions
 ```
 ***
