@@ -6,6 +6,7 @@
     1. Action
         1. Preconditions
         2. Effects
+5. [Constraints](#constraint)
 
 
 ## Predicates
@@ -109,3 +110,36 @@ end_action
 end_actions
 ```
 ***
+## Constraints
+> **begin_constraints**
+>
+>> quantidade de grupos de constraints
+>>
+>> **begin_constraint**
+>>
+>>> quantidade de proposições
+>>>
+>>> n predicados descritos pelo número que o representa
+>>
+>> **end_constraint**
+>
+> **end_constraints**
+
+Example:
+```
+begin_constraints
+2
+begin_constraint
+2
+10
+11
+end_constraint
+begin_constraint
+4
+12
+14
+15
+17
+end_constraint
+end_constraints
+```
